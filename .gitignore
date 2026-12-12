@@ -1,0 +1,10 @@
+# Excel temporary files
+~$*
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
